@@ -1,3 +1,19 @@
+<div align="center">
+
+| `Contents` |
+| ---------- |
+| [Define the constants needed]() |
+| [Create a service class]() |
+| [Define the channel creation]() |
+| [Define the runtime permission]() |
+| [Define the permissions in the manifest]() |
+| [Declare the service tag in the manifest inside the application class]() |
+| [Initiate start and stop actions from your UI]() |
+
+</div>
+
+
+
 
 ## `Define the constants needed`
 ```kotlin
@@ -70,7 +86,7 @@ class MyApplication: Application() {
 }
 ```
 
-## `Define the runtime permission, If needed`
+## `Define the runtime permission`
 ```kotlin
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
