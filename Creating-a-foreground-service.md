@@ -2,13 +2,13 @@
 
 | `Contents` |
 | ---------- |
-| [Define the constants needed]() |
-| [Create a service class]() |
-| [Define the channel creation]() |
+| [Define the constants needed](https://github.com/devrath/AIDL-Connector/wiki/Creating-a-foreground-service#define-the-constants-needed) |
+| [Create a service class](https://github.com/devrath/AIDL-Connector/wiki/Creating-a-foreground-service#create-a-service-class) |
+| [Define the channel creation](https://github.com/devrath/AIDL-Connector/wiki/Creating-a-foreground-service#define-the-channel-creation) |
 | [Define the runtime permission]() |
-| [Define the permissions in the manifest]() |
-| [Declare the service tag in the manifest inside the application class]() |
-| [Initiate start and stop actions from your UI]() |
+| [Define the permissions in the manifest](https://github.com/devrath/AIDL-Connector/wiki/Creating-a-foreground-service#define-the-runtime-permission) |
+| [Declare the service tag in the manifest]() |
+| [Initiate start and stop actions from your UI](Initiate start and stop actions from your UI) |
 
 </div>
 
@@ -109,7 +109,7 @@ class MainActivity : ComponentActivity() {
 <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 ```
 
-## `Declare the service tag in the manifest inside the application class`
+## `Declare the service tag in the manifest`
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
