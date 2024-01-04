@@ -7,7 +7,7 @@
 | [Define the channel creation](https://github.com/devrath/AIDL-Connector/wiki/Creating-a-foreground-service#define-the-channel-creation) |
 | [Define the runtime permission]() |
 | [Define the permissions in the manifest](https://github.com/devrath/AIDL-Connector/wiki/Creating-a-foreground-service#define-the-runtime-permission) |
-| [Declare the service tag in the manifest]() |
+| [Declare the service tag in the manifest](https://github.com/devrath/AIDL-Connector/wiki/Creating-a-foreground-service#declare-the-service-tag-in-the-manifest) |
 | [Initiate start and stop actions from your UI](Initiate start and stop actions from your UI) |
 
 </div>
